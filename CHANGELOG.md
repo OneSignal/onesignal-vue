@@ -1,5 +1,11 @@
 # Changelog
 
+## [2.8.0](https://github.com/OneSignal/onesignal-vue/compare/2.7.4...2.8.0) (2026-12-02)
+
+### Features
+
+* add support for Identity Verification ([#90](https://github.com/OneSignal/onesignal-vue/issues/90)) ([8098353](https://github.com/OneSignal/onesignal-vue/commit/8098353bfdeddc71ac9a8da22d734ec14fbf4dd9))
+
 ## [2.7.4](https://github.com/OneSignal/onesignal-vue/compare/2.7.3...2.7.4) (2026-06-25)
 
 ### Bug Fixes
