@@ -1,5 +1,11 @@
 # Changelog
 
+## [2.8.1](https://github.com/OneSignal/onesignal-vue/compare/2.8.0...2.8.1) (2026-12-22)
+
+### Documentation
+
+* lead the OneSignal intro with email (DE-710) ([#92](https://github.com/OneSignal/onesignal-vue/issues/92)) ([8622d70](https://github.com/OneSignal/onesignal-vue/commit/8622d70436eb1ba2930bcc394a3ed4900ca1dac6))
+
 ## [2.8.0](https://github.com/OneSignal/onesignal-vue/compare/2.7.4...2.8.0) (2026-12-02)
 
 ### Features
